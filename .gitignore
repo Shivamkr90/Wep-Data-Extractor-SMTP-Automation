@@ -1,0 +1,6 @@
+# Enviroment variables / secret credentials
+.env
+
+# python cache files
+__pycache__/
+*.pyc
